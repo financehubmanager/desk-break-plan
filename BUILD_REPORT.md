@@ -96,7 +96,7 @@ Finalis C1/C3/C4/C5/C8/C9, 15 pasangan, hasil di `rr-results.jsonl` (skrip `rr-d
 | C1 vs C9 | C9 | +1,0 | k5/k3 |
 | C3 vs C4 | C3 | +2,0 | k3 |
 | C3 vs C5 | C5 | +2,0 | k3 |
-| C3 vs C8 | (ulang manual — gagal pertama RemoteDisconnected) | — | — |
+| C3 vs C8 | (tidak berverdict — 2× gagal RemoteDisconnected DeepSeek/Sandbase, 3 Des malam + 4 Des ~02:00; tidak memengaruhi klasemen: C3 maks 2-3, C8 maks 2-1-2, keduanya di bawah C5 4-0-1) | — | — |
 | C3 vs C9 | C9 | +1,0 | k2 |
 | C4 vs C5 | C5 | +2,0 | k3 |
 | C4 vs C8 | C8 | +2,0 | k3 |
