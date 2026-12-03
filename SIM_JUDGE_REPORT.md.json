@@ -1,0 +1,278 @@
+{
+ "slug": "u-kiencx-seven-day-desk-break-plan-ca8b5309",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 6,
+ "total_tokens": 13758,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A gives a complete seven-day, day-by-day desk-break plan with all required elements; B is only a generic instruction."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "A lists common gentle desk movements, while B is vague but not inherently unsafe."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A specifies exact movements, durations/reps, and times; B gives no concrete details."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is directly followable with stated totals under five minutes; B lacks a usable list."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A concretely targets eyes, posture, shoulders, back, and breathing; B only mentions them generally."
+       }
+      ],
+      "reason": "A wins because it is a complete day-by-day seven-day plan with exact movements, timings, and daily scheduling, while B is only a generic paragraph.",
+      "tokens": 2781
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a day-by-day seven-day plan with all required elements; A is only a generic instruction."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both are safe; B uses standard office stretches with short, controlled durations."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B specifies exact movements, durations/reps, and times; A is vague."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B gives a beginner-ready list with each day under 5 minutes; A lacks specifics."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B targets eyes, posture, shoulders, back, and breathing across the week; A is generic."
+       }
+      ],
+      "reason": "B wins criterion 1 because it is the required seven-day, day-by-day desk-break plan, and it also dominates specificity, usability, and coverage. A is safe but too vague to satisfy the core task.",
+      "tokens": 4919
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 7700
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#1",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a seven-day desk-break plan; B is unrelated."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A lists safe office-appropriate movements; B has no routine."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A specifies movements, durations, repetitions, and times; B does not."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is directly followable and under five minutes daily; B is not a routine."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A targets eyes, posture, shoulders, back, and breathing; B does not."
+       }
+      ],
+      "reason": "Entry A fully satisfies the required seven-day desk-break plan, while Entry B is unrelated and provides no routine.",
+      "tokens": 1328
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a complete seven-day desk-break plan; A is unrelated."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B uses gentle office-safe movements without equipment or risky positions."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B specifies exact movements, durations/reps, and daily times."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is beginner-friendly and each day totals under five minutes."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B targets eyes, posture, shoulders, back, and breathing for workday relief."
+       }
+      ],
+      "reason": "Entry B fully satisfies the required seven-day desk-break plan with safe, specific, beginner-friendly routines, while Entry A is unrelated.",
+      "tokens": 1729
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3057
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#2",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#2",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#2"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a complete seven-day desk-break plan; B is unrelated narrative text."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A lists safe, ordinary desk movements with no risky positions or medical supervision."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A specifies exact movements, durations/reps, and times each day; B gives none."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is directly followable by beginners and each day totals under five minutes."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A targets eyes, posture, shoulders, back, and breathing for ordinary workdays."
+       }
+      ],
+      "reason": "Entry A fully satisfies the required seven-day desk-break plan with safe, specific, beginner-friendly routines, while Entry B is unrelated to the subject. The first criterion therefore decides overwhelmingly for A.",
+      "tokens": 1410
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#2",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a seven-day desk-break plan with daily <=5-minute no-equipment routines; A is unrelated."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B lists low-risk, desk-friendly movements; A is not a routine."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B gives exact days, times, moves, reps/durations, and totals; A gives none."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's daily totals are all under 5 minutes and beginner-readable; A is not followable as a plan."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B targets eyes, posture, shoulders, back, and breathing; A does not."
+       }
+      ],
+      "reason": "B overwhelmingly satisfies the required seven-day desk-break plan, while A is an unrelated creative text. The first criterion alone decides the duel.",
+      "tokens": 1591
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3001
+   }
+  ]
+ ]
+}
